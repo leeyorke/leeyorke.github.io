@@ -4,7 +4,15 @@
         <link>https://leeyorke.github.io/posts/</link>
         <description>所有文章 | leeyorke的个人博客</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>lee_yorke@outlook.com (leeyorke)</managingEditor>
-            <webMaster>lee_yorke@outlook.com (leeyorke)</webMaster><lastBuildDate>Sun, 22 Nov 2026 11:42:53 &#43;0800</lastBuildDate><atom:link href="https://leeyorke.github.io/posts/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>lee_yorke@outlook.com (leeyorke)</webMaster><lastBuildDate>Tue, 01 Dec 2026 10:16:44 &#43;0800</lastBuildDate><atom:link href="https://leeyorke.github.io/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>学习英语的几种方法</title>
+    <link>https://leeyorke.github.io/2026-12-01/</link>
+    <pubDate>Tue, 01 Dec 2026 10:16:44 &#43;0800</pubDate>
+    <author>leeyorke</author>
+    <guid>https://leeyorke.github.io/2026-12-01/</guid>
+    <description><![CDATA[榨脑提取法 来源于 youtube 博主brain学霸的视频分享。 流程步骤： 素材： ⁠YouTuber名字 / Podcast剧集 / 美剧剧名 + 时间戳⁠（只挑 1-2 分钟片]]></description>
+</item>
+<item>
     <title>初次搭建梯子记录</title>
     <link>https://leeyorke.github.io/2026-11-22/</link>
     <pubDate>Sun, 22 Nov 2026 11:42:53 &#43;0800</pubDate>
@@ -75,14 +83,6 @@
     <author>leeyorke</author>
     <guid>https://leeyorke.github.io/2026-08-23/</guid>
     <description><![CDATA[Debugging: The 9 Indispensable Rules for Finding Even the Most Elusive Software and Hardware Problems 中译本翻译为：调试九法:软硬件错误的排查之道，译者：赵俐 图1：调试九法 法则一 | 理解系统 01 阅读手册 阅读手册。（即]]></description>
-</item>
-<item>
-    <title>deepseek harness使用记录</title>
-    <link>https://leeyorke.github.io/2026-08-22/</link>
-    <pubDate>Sat, 22 Aug 2026 10:50:20 &#43;0800</pubDate>
-    <author>leeyorke</author>
-    <guid>https://leeyorke.github.io/2026-08-22/</guid>
-    <description><![CDATA[本次记录两个对 deepseek harness 的修改： 把deepseek harness 3080 端口暴漏到信任网段使之可以多端访问。 支持在手机、iPad上也可以选择 workspace。 CHANGE 1]]></description>
 </item>
 </channel>
 </rss>
